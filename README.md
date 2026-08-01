@@ -40,15 +40,10 @@ I'm always interested in collaborating on interesting projects, learning from ex
 ![Outbox Pattern](https://img.shields.io/badge/Outbox%20Pattern-2C3E50?style=for-the-badge)
 ![Event Driven](https://img.shields.io/badge/Event%20Driven-2C3E50?style=for-the-badge)
 ![Circuit Breaker](https://img.shields.io/badge/Circuit%20Breaker-2C3E50?style=for-the-badge)
-![DDD](https://img.shields.io/badge/DDD-2C3E50?style=for-the-badge)
 
 **🔹 Databases & Caching**
 
 ![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
 
 **🔹 Real-time & Background Jobs**
 
@@ -56,8 +51,6 @@ I'm always interested in collaborating on interesting projects, learning from ex
 
 **🔹 Automation & Integrations**
 
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Webhooks](https://img.shields.io/badge/Webhooks-2C3E50?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST%20API-2C3E50?style=for-the-badge)
 
 **🔹 DevOps & Infrastructure**
