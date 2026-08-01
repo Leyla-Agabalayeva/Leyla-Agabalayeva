@@ -53,20 +53,6 @@ I'm always interested in collaborating on interesting projects, learning from ex
 **🔹 Real-time & Background Jobs**
 
 ![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Quartz.NET](https://img.shields.io/badge/Quartz.NET-512BD4?style=for-the-badge)
-![Hangfire](https://img.shields.io/badge/Hangfire-1E1E1E?style=for-the-badge)
-
-**🔹 Machine Learning & AI**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-1C3C3C?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-1C3C3C?style=for-the-badge)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **🔹 Automation & Integrations**
 
